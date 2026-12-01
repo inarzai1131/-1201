@@ -201,8 +201,33 @@
     }
 
     /* ==========================================================================
-       4. HOME (첫 화면: 좌측 큰 대표 문구+이름+'활동보러가기' 버튼+'사진바꾸기' 버튼, 우측 프로필 사진)
+       4. HOME (첫 화면 등장 애니메이션: 아래에서 위로 20px, 0.6초, 1회 실행)
        ========================================================================== */
+    @keyframes heroFadeUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-title-anim {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroFadeUp 0.6s ease forwards;
+      animation-iteration-count: 1;
+    }
+
+    .hero-sub-anim {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroFadeUp 0.6s ease 0.2s forwards;
+      animation-iteration-count: 1;
+    }
+
     #home {
       min-height: 100vh;
       padding-top: calc(var(--header-height) + 60px);
@@ -862,12 +887,12 @@
       <div class="container">
         <div class="hero-grid">
           <div class="hero-left">
-            <p class="hero-name">나르자공명8892</p>
-            <h1 class="hero-headline">
+            <p class="hero-name hero-title-anim">나르자공명8892</p>
+            <h1 class="hero-headline hero-sub-anim">
               “당신도 저와 같이 무엇이든 할수 있습니다. 당신의 생활을 디지털로 응원합니다.”
             </h1>
 
-            <div class="hero-cta-group">
+            <div class="hero-cta-group hero-sub-anim">
               <a href="#work" class="btn-primary">활동보러가기</a>
               <button type="button" class="btn-photo-switch" id="changePhotoBtn">사진바꾸기</button>
               <p class="photo-switch-status" id="photoSwitchStatus" role="status" aria-live="polite"></p>

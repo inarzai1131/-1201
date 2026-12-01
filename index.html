@@ -265,4 +265,1017 @@
     }
 
     .btn-primary:hover {
-      background-color:
+      background-color: var(--color-primary);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(45, 119, 109, 0.28);
+    }
+
+    .btn-photo-switch {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-white);
+      color: var(--color-point);
+      border: 2px solid var(--color-primary);
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 13px 28px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .btn-photo-switch:hover {
+      background-color: var(--color-primary);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .photo-switch-status {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      min-height: 20px;
+    }
+
+    /* 우측 프로필 사진 프레임 (image 폴더의 사진 표시 + 미로드 시 자리표시자 자동 전환) */
+    .hero-right {
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-frame {
+      width: 100%;
+      max-width: 380px;
+      aspect-ratio: 4 / 5;
+      background-color: var(--bg-white);
+      border: 2px solid var(--color-mint);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .profile-caption-badge {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      background-color: rgba(24, 40, 59, 0.78);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      backdrop-filter: blur(6px);
+      pointer-events: none;
+    }
+
+    .profile-fallback {
+      width: 100%;
+      height: 100%;
+      padding: 36px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(155deg, #FFFFFF 0%, #E8F5EF 100%);
+    }
+
+    .profile-fallback-badge {
+      display: inline-block;
+      background-color: var(--color-mint);
+      color: var(--color-point);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 16px;
+    }
+
+    .profile-fallback-name {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--color-point);
+      margin-bottom: 10px;
+    }
+
+    .profile-fallback-hint {
+      font-size: 0.86rem;
+      color: var(--color-muted);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       5. ABOUT & SKILLS (자기소개 -> 강점카드 3개)
+       ========================================================================== */
+    #about {
+      background-color: var(--bg-white);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .about-intro-box {
+      background-color: var(--bg-main);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      margin-bottom: 64px;
+      border: 1px solid var(--border-light);
+    }
+
+    .about-role {
+      display: inline-block;
+      background-color: var(--color-mint);
+      color: var(--color-point);
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 18px;
+    }
+
+    .about-one-liner {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--color-point);
+      margin-bottom: 20px;
+      line-height: 1.45;
+    }
+
+    .about-detail {
+      font-size: 1.12rem;
+      color: var(--color-text);
+      line-height: 1.8;
+    }
+
+    .about-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .about-meta-item {
+      font-size: 1rem;
+      color: var(--color-muted);
+    }
+
+    .about-meta-item strong {
+      color: var(--color-point);
+      margin-right: 8px;
+    }
+
+    #skills {
+      padding-top: 32px;
+      scroll-margin-top: calc(var(--header-height) + 20px);
+    }
+
+    .strength-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .strength-card {
+      background-color: var(--bg-main);
+      border: 1px solid var(--color-mint);
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    }
+
+    .strength-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      background-color: #FFFFFF;
+    }
+
+    .strength-num {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .strength-title {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--color-point);
+      margin-bottom: 12px;
+    }
+
+    .strength-desc {
+      font-size: 0.98rem;
+      color: var(--color-text);
+      line-height: 1.65;
+    }
+
+    /* ==========================================================================
+       6. WORK & GALLERY (활동 2개를 큰 카드로 나란히 -> 취미 한 줄 -> 갤러리)
+       ========================================================================== */
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+      margin-bottom: 48px;
+    }
+
+    .work-card {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 48px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 320px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--color-primary);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .work-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background-color: var(--bg-main);
+      color: var(--color-primary);
+      border: 1px solid var(--color-mint);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 24px;
+    }
+
+    .work-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 16px;
+    }
+
+    .work-desc {
+      font-size: 1.12rem;
+      color: var(--color-muted);
+      line-height: 1.65;
+    }
+
+    .work-footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--color-point);
+    }
+
+    .hobby-strip {
+      background-color: var(--bg-white);
+      border: 1px solid var(--color-mint);
+      border-radius: var(--radius-pill);
+      padding: 20px 32px;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 84px;
+    }
+
+    .hobby-icon {
+      width: 24px;
+      height: 24px;
+      color: var(--color-primary);
+      flex-shrink: 0;
+    }
+
+    .hobby-text {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--color-text);
+    }
+
+    .hobby-text span {
+      color: var(--color-primary);
+      margin-right: 6px;
+    }
+
+    #gallery {
+      padding-top: 40px;
+      scroll-margin-top: calc(var(--header-height) + 20px);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .gallery-card {
+      aspect-ratio: 4 / 5;
+      background-color: var(--bg-white);
+      border: 1.5px solid var(--color-mint);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      position: relative;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-placeholder {
+      width: 100%;
+      height: 100%;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 1.5px dashed var(--color-mint);
+      border-radius: var(--radius-md);
+      color: var(--color-muted);
+    }
+
+    .gallery-placeholder svg {
+      width: 28px;
+      height: 28px;
+      color: var(--color-primary);
+      margin-bottom: 10px;
+      opacity: 0.75;
+    }
+
+    .gallery-placeholder-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--color-point);
+      margin-bottom: 4px;
+    }
+
+    .gallery-placeholder-sub {
+      font-size: 0.8rem;
+      color: var(--color-muted);
+    }
+
+    /* ==========================================================================
+       7. CONTACT (마지막 연락 버튼 및 공개된 연락 방법)
+       ========================================================================== */
+    #contact {
+      background-color: var(--bg-white);
+      border-top: 1px solid var(--border-light);
+      text-align: center;
+    }
+
+    .contact-box {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 32px;
+      background-color: var(--bg-main);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--color-mint);
+    }
+
+    .contact-headline {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 16px;
+    }
+
+    .contact-sub {
+      font-size: 1.05rem;
+      color: var(--color-muted);
+      margin-bottom: 36px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--bg-white);
+      color: var(--color-point);
+      border: 2px solid var(--color-point);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 16px 32px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--color-point);
+      color: #FFFFFF;
+    }
+
+    .copy-feedback {
+      margin-top: 16px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      min-height: 22px;
+    }
+
+    /* ==========================================================================
+       8. 푸터
+       ========================================================================== */
+    footer {
+      padding: 40px 24px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--color-muted);
+      background-color: var(--bg-main);
+    }
+
+    /* ==========================================================================
+       9. 반응형 미디어 쿼리 (태블릿 및 모바일 최적화)
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .profile-frame {
+        max-width: 420px;
+      }
+
+      .strength-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .work-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 88px 20px;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: var(--header-height);
+        left: 0;
+        width: 100%;
+        background-color: rgba(244, 250, 247, 0.98);
+        border-bottom: 1px solid var(--border-light);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 24px 28px;
+        gap: 16px;
+        transform: translateY(-120%);
+        opacity: 0;
+        pointer-events: none;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+      }
+
+      .nav-menu.open {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .nav-link {
+        font-size: 1.05rem;
+        width: 100%;
+        padding: 8px 0;
+      }
+
+      .section-title {
+        font-size: 1.75rem;
+        margin-bottom: 32px;
+      }
+
+      .about-intro-box {
+        padding: 32px 24px;
+      }
+
+      .about-one-liner {
+        font-size: 1.25rem;
+      }
+
+      .work-card {
+        padding: 36px 28px;
+        min-height: auto;
+      }
+
+      .hobby-strip {
+        border-radius: var(--radius-md);
+        width: 100%;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .contact-actions {
+        flex-direction: column;
+      }
+
+      .btn-primary,
+      .btn-outline,
+      .btn-photo-switch {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 고정 내비게이션 -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <span>다가오는 미래의 디지털을 같이 경험해요</span>
+        <span class="brand-sub">just do it</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="메뉴 열기" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">HOME</a>
+        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="#work" class="nav-link">WORK</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+        <a href="#skills" class="nav-link">SKILLS</a>
+        <a href="#gallery" class="nav-link">GALLERY</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME 섹션 -->
+    <section id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <p class="hero-name">나르자공명8892</p>
+            <h1 class="hero-headline">
+              “당신도 저와 같이 무엇이든 할수 있습니다. 당신의 생활을 디지털로 응원합니다.”
+            </h1>
+
+            <div class="hero-cta-group">
+              <a href="#work" class="btn-primary">활동보러가기</a>
+              <button type="button" class="btn-photo-switch" id="changePhotoBtn">사진바꾸기</button>
+              <p class="photo-switch-status" id="photoSwitchStatus" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="profile-frame" id="heroProfileFrame">
+              <img
+                src="image/images (1).jpg"
+                alt="나르자공명8892 프로필 사진"
+                id="heroProfileImg"
+              />
+              <span class="profile-caption-badge" id="heroPhotoCaption">image / images (1)</span>
+              <div class="profile-fallback" id="heroProfileFallback" style="display: none;">
+                <span class="profile-fallback-badge">따뜻한 선생님</span>
+                <p class="profile-fallback-name">나르자공명8892</p>
+                <p class="profile-fallback-hint" id="heroFallbackText">
+                  image 폴더의 사진을 불러오는 자리입니다.<br />
+                  (image 폴더 안에 사진 파일을 넣어 주세요)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT & SKILLS 섹션 -->
+    <section id="about">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">ABOUT</span>
+          <h2 class="section-title">나르자공명8892를 소개합니다</h2>
+
+          <div class="about-intro-box">
+            <span class="about-role">따뜻한 선생님</span>
+            <p class="about-one-liner">
+              저는 당신의 건강한 삶을 디지털로 응원 하는 사람입니다.
+            </p>
+            <p class="about-detail">
+              컴퓨터, 스마트폰, 노인 인지에 도움되는 수업 등을 하고 있습니다. 공부, 운동 건강하게 살기 위한 어떤 일을 실천하며 함께 나아갑니다.
+            </p>
+
+            <div class="about-meta-row">
+              <div class="about-meta-item">
+                <strong>잘하는 것</strong>정리정돈
+              </div>
+              <div class="about-meta-item">
+                <strong>요즘 배우고 있는 것</strong>바이브코딩
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="skills" class="reveal">
+          <span class="section-label">SKILLS</span>
+          <h3 class="section-title" style="font-size: 1.65rem; margin-bottom: 32px;">나를 표현하는 세 가지 키워드</h3>
+
+          <div class="strength-grid">
+            <div class="strength-card">
+              <span class="strength-num">01</span>
+              <h4 class="strength-title">건강</h4>
+              <p class="strength-desc">
+                공부와 운동을 통해 건강하게 살기 위한 일상을 꾸준히 이어갑니다.
+              </p>
+            </div>
+
+            <div class="strength-card">
+              <span class="strength-num">02</span>
+              <h4 class="strength-title">성실</h4>
+              <p class="strength-desc">
+                내 할 일을 열심히 하며, 정리정돈된 마음으로 배움과 수업을 준비합니다.
+              </p>
+            </div>
+
+            <div class="strength-card">
+              <span class="strength-num">03</span>
+              <h4 class="strength-title">밝음</h4>
+              <p class="strength-desc">
+                누구나 디지털을 즐겁고 편안하게 경험할 수 있도록 밝은 에너지로 응원합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WORK & GALLERY 섹션 -->
+    <section id="work">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">WORK</span>
+          <h2 class="section-title">함께 나누는 디지털 활동</h2>
+
+          <div class="work-grid">
+            <article class="work-card">
+              <div>
+                <span class="work-tag">활동 01</span>
+                <h3 class="work-title">유튜브 크리에이터</h3>
+                <p class="work-desc">
+                  인간의 마음이 편안해지는 활동
+                </p>
+              </div>
+              <div class="work-footer">
+                기간 · 장소 : 유튜브
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div>
+                <span class="work-tag">활동 02</span>
+                <h3 class="work-title">웹사이트 만드는 사람</h3>
+                <p class="work-desc">
+                  인간을 이롭게 하는 바이브 코딩
+                </p>
+              </div>
+              <div class="work-footer">
+                배움과 실천 : 바이브코딩
+              </div>
+            </article>
+          </div>
+
+          <div class="hobby-strip" aria-label="좋아하는 것">
+            <svg class="hobby-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9 10h.01"></path>
+              <path d="M15 10h.01"></path>
+              <path d="M9.5 15h5"></path>
+            </svg>
+            <p class="hobby-text">
+              <span>좋아하는 것</span> 멍때리기
+            </p>
+          </div>
+        </div>
+
+        <div id="gallery" class="reveal">
+          <span class="section-label">GALLERY</span>
+          <h3 class="section-title" style="font-size: 1.65rem; margin-bottom: 28px;">사진 기록</h3>
+
+          <div class="gallery-grid">
+            <div class="gallery-card">
+              <img src="image/images (1).jpg" alt="활동 사진 1" data-basename="image/images (1)" class="smart-photo" />
+              <div class="gallery-placeholder" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <p class="gallery-placeholder-title">images (1)</p>
+                <p class="gallery-placeholder-sub">image 폴더 자리표시자</p>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <img src="image/images (2).jpg" alt="활동 사진 2" data-basename="image/images (2)" class="smart-photo" />
+              <div class="gallery-placeholder" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <p class="gallery-placeholder-title">images (2)</p>
+                <p class="gallery-placeholder-sub">image 폴더 자리표시자</p>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <img src="image/images (3).jpg" alt="활동 사진 3" data-basename="image/images (3)" class="smart-photo" />
+              <div class="gallery-placeholder" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <p class="gallery-placeholder-title">images (3)</p>
+                <p class="gallery-placeholder-sub">image 폴더 자리표시자</p>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <img src="image/images (4).jpg" alt="활동 사진 4" data-basename="image/images (4)" class="smart-photo" />
+              <div class="gallery-placeholder" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <p class="gallery-placeholder-title">images (4)</p>
+                <p class="gallery-placeholder-sub">image 폴더 자리표시자</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CONTACT 섹션 -->
+    <section id="contact">
+      <div class="container reveal">
+        <span class="section-label">CONTACT</span>
+        <div class="contact-box">
+          <h2 class="contact-headline">연락하기</h2>
+          <p class="contact-sub">
+            이메일과 블로그를 통해 소통하실 수 있습니다.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:ej990990@gmail.com" class="btn-primary">
+              이메일 보내기 (ej990990@gmail.com)
+            </a>
+            <button type="button" class="btn-outline" id="copyEmailBtn">
+              이메일 주소 복사하기
+            </button>
+            <!-- [링크 교체 안내] 블로그 주소가 준비되면 href="#" 부분을 실제 블로그 URL로 변경해 주세요. -->
+            <a href="#contact" class="btn-outline" id="blogLinkBtn">
+              블로그 바로가기
+            </a>
+          </div>
+          <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>다가오는 미래의 디지털을 같이 경험해요 just do it · 나르자공명8892</p>
+  </footer>
+
+  <script>
+    (function () {
+      const extensions = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.PNG'];
+
+      // 기본 이미지 파일 후보 목록 ('image' 폴더 기준)
+      const photoCandidates = [
+        { base: 'image/images (1)', label: 'image / images (1)' },
+        { base: 'image/images (2)', label: 'image / images (2)' },
+        { base: 'image/images (3)', label: 'image / images (3)' },
+        { base: 'image/images (4)', label: 'image / images (4)' },
+        { base: 'image/images', label: 'image / images' }
+      ];
+
+      // 1. 갤러리 사진 확장자 자동 탐색 및 미존재 시 자리표시자 표시
+      document.querySelectorAll('.smart-photo').forEach(function (img) {
+        const baseName = img.getAttribute('data-basename');
+        let attempt = 0;
+
+        img.addEventListener('error', function () {
+          attempt += 1;
+          if (attempt < extensions.length) {
+            img.src = baseName + extensions[attempt];
+          } else {
+            img.style.display = 'none';
+            const fallback = img.nextElementSibling;
+            if (fallback) {
+              fallback.style.display = 'flex';
+            }
+          }
+        });
+      });
+
+      // 2. 첫 화면 '사진바꾸기' 버튼으로 image 폴더 사진 순환 표시
+      const changePhotoBtn = document.getElementById('changePhotoBtn');
+      const heroProfileImg = document.getElementById('heroProfileImg');
+      const heroProfileFallback = document.getElementById('heroProfileFallback');
+      const heroPhotoCaption = document.getElementById('heroPhotoCaption');
+      const heroFallbackText = document.getElementById('heroFallbackText');
+      const photoSwitchStatus = document.getElementById('photoSwitchStatus');
+
+      let currentPhotoIdx = 0;
+      let extAttempt = 0;
+
+      function loadHeroPhoto(index, showStatusMsg) {
+        const item = photoCandidates[index];
+        extAttempt = 0;
+        heroProfileImg.style.display = 'block';
+        heroProfileFallback.style.display = 'none';
+        heroPhotoCaption.style.display = 'inline-block';
+        heroPhotoCaption.textContent = item.label;
+        heroProfileImg.src = item.base + extensions[0];
+
+        if (showStatusMsg) {
+          photoSwitchStatus.textContent = '선택한 사진: ' + item.label;
+        }
+      }
+
+      heroProfileImg.addEventListener('error', function () {
+        extAttempt += 1;
+        const item = photoCandidates[currentPhotoIdx];
+        if (extAttempt < extensions.length) {
+          heroProfileImg.src = item.base + extensions[extAttempt];
+        } else {
+          heroProfileImg.style.display = 'none';
+          heroPhotoCaption.style.display = 'none';
+          heroProfileFallback.style.display = 'flex';
+          heroFallbackText.innerHTML =
+            '<strong>' + item.label + '</strong> 파일을 찾지 못해 자리표시자를 표시 중입니다.<br />image 폴더에 사진 파일을 넣어 주세요.';
+        }
+      });
+
+      changePhotoBtn.addEventListener('click', function () {
+        currentPhotoIdx = (currentPhotoIdx + 1) % photoCandidates.length;
+        loadHeroPhoto(currentPhotoIdx, true);
+      });
+
+      // 초기 첫 사진 로드
+      loadHeroPhoto(0, false);
+
+      // 3. 모바일 메뉴 토글
+      const mobileToggle = document.getElementById('mobileToggle');
+      const navMenu = document.getElementById('navMenu');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      mobileToggle.addEventListener('click', function () {
+        const isOpen = navMenu.classList.toggle('open');
+        mobileToggle.setAttribute('aria-expanded', isOpen);
+      });
+
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          navMenu.classList.remove('open');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // 4. 스크롤 시 헤더 그림자 및 현재 섹션 메뉴 활성화
+      const header = document.getElementById('header');
+      const sections = document.querySelectorAll('section[id]');
+
+      function onScroll() {
+        if (window.scrollY > 20) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+
+        const scrollPos = window.scrollY + 140;
+        sections.forEach(function (sec) {
+          const top = sec.offsetTop;
+          const height = sec.offsetHeight;
+          const id = sec.getAttribute('id');
+
+          if (scrollPos >= top && scrollPos < top + height) {
+            navLinks.forEach(function (link) {
+              link.classList.remove('active');
+              if (link.getAttribute('href') === '#' + id) {
+                link.classList.add('active');
+              }
+            });
+          }
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // 5. 스크롤 부드러운 등장 애니메이션
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('visible');
+        });
+      }
+
+      // 6. 이메일 복사 및 블로그 링크 안내
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      const blogLinkBtn = document.getElementById('blogLinkBtn');
+      const copyFeedback = document.getElementById('copyFeedback');
+      const emailAddress = 'ej990990@gmail.com';
+
+      copyEmailBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(emailAddress).then(function () {
+            copyFeedback.textContent = '이메일 주소(ej990990@gmail.com)가 복사되었습니다.';
+          });
+        } else {
+          const tempInput = document.createElement('input');
+          tempInput.value = emailAddress;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          document.execCommand('copy');
+          document.body.removeChild(tempInput);
+          copyFeedback.textContent = '이메일 주소(ej990990@gmail.com)가 복사되었습니다.';
+        }
+      });
+
+      blogLinkBtn.addEventListener('click', function (e) {
+        if (blogLinkBtn.getAttribute('href') === '#contact') {
+          e.preventDefault();
+          copyFeedback.textContent = '블로그 주소가 연결될 자리입니다. 코드의 href 속성에 블로그 주소를 입력해 주세요.';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

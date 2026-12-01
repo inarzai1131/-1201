@@ -1127,13 +1127,13 @@
       const extensions = ['.jpg', '.jpeg', '.png', '.webp', '.JPG', '.PNG'];
 
       // 기본 이미지 파일 후보 목록 ('image' 폴더 기준)
-      const photoCandidates = [
-        { base: 'image/images (1)', label: 'image / images (1)' },
-        { base: 'image/images (2)', label: 'image / images (2)' },
-        { base: 'image/images (3)', label: 'image / images (3)' },
-        { base: 'image/images (4)', label: 'image / images (4)' },
-        { base: 'image/images', label: 'image / images' }
-      ];
+   const photoCandidates = [
+  { base: 'images/images (1)', label: 'images / images (1)' },
+  { base: 'images/images (2)', label: 'images / images (2)' },
+  { base: 'images/images (3)', label: 'images / images (3)' },
+  { base: 'images/images (4)', label: 'images / images (4)' },
+  { base: 'images/images', label: 'images / images' }
+];
 
       // 1. 갤러리 사진 확장자 자동 탐색 및 미존재 시 자리표시자 표시
       document.querySelectorAll('.smart-photo').forEach(function (img) {
